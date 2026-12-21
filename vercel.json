@@ -1,1 +1,12 @@
-{"rewrites":[{"source":"/(.*)","destination":"/"}]}
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://stockmate-backend-214k.onrender.com/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
