@@ -1,11 +1,13 @@
+
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "https://stockmate-backend-214k.onrender.com/api/$1"
+      "source": "/api/:path*",
+      "destination": "https://stockmate-backend-214k.onrender.com/api/:path*"
     },
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "destination": "/"
     }
   ]
