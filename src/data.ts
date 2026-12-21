@@ -1,4 +1,4 @@
-﻿export type Row = Record<string, string | number | boolean>;
+﻿export type Row = Record<string, string | number | boolean | null>;
 export type ModuleKey = 'Products'|'Categories'|'Suppliers'|'Customers'|'Employees'|'Dairy Products'|'Purchase Items'|'Sales'|'Sale Items'|'Payments'|'Warehouses'|'Stock Transactions';
 
 export const modules: ModuleKey[] = ['Products','Categories','Suppliers','Customers','Employees','Dairy Products','Purchase Items','Sales','Sale Items','Payments','Warehouses','Stock Transactions'];

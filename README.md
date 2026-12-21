@@ -98,7 +98,29 @@ npm run preview
 
 ## 💡 Project Overview
 
-StockMate is currently developed as a frontend demonstration using sample data and browser-side storage. It focuses on the interface and inventory management workflows. A live backend and database integration are not currently included.
+StockMate includes a Django backend using the existing SQLite database. After signing in through the Django session, the inventory modules, dashboard totals, and reports load from authenticated Django JSON APIs. The previous `stockmate-demo-v1` browser records are retained and imported once only if every inventory table is empty.
+
+Some presentation-only features remain browser-local: notifications, theme, preference toggles, and quick navigation. The SQL schema has no Purchases header, notification, or preference table, so those records are not sent to Django.
+
+## Run both applications locally
+
+Start Django from the backend project directory:
+
+```powershell
+cd C:\Users\Asus\Desktop\DJANGO\myproject
+..\myenv\Scripts\python.exe -m pip install -r requirements.txt
+..\myenv\Scripts\python.exe manage.py migrate
+..\myenv\Scripts\python.exe manage.py runserver
+```
+
+In a second terminal, start Vite:
+
+```powershell
+cd C:\Users\Asus\Desktop\STOCKMATE
+npm run dev
+```
+
+Open the Vite URL (normally `http://localhost:5173`). Vite proxies `/api` requests to Django on `127.0.0.1:8000`.
 
 ## 🎯 Project Goals
 

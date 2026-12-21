@@ -267,3 +267,10 @@ html[data-theme="dark"] .ambient-glow-cursor{background:radial-gradient(circle,r
 @media(max-width:560px){.settings-layout{grid-template-columns:minmax(0,1fr);gap:12px}.settings-layout>.settings-card,.settings-layout>.reset-card{padding:15px}}
 
 @media(min-width:801px){.hero-visual .preview-window{max-width:640px;margin-left:auto}}
+
+.auth-loading{min-height:100vh;display:grid;place-items:center;color:#68778c;font-size:14px}
+.auth-global-error{position:fixed;z-index:1000;top:14px;left:50%;transform:translateX(-50%);max-width:min(560px,calc(100% - 28px));padding:11px 15px;border:1px solid #f0c6c2;border-radius:4px;background:#fff1f0;color:#a93e3a;font-size:12px;box-shadow:0 6px 24px #17243a1c}
+.login-divider{display:flex;align-items:center;gap:12px;margin:20px 0 14px;color:#99a4b2;font-size:9px;letter-spacing:1px}
+.login-divider:before,.login-divider:after{content:"";height:1px;background:#e5eaf0;flex:1}
+.google-sign-in-button{min-height:40px;display:flex;justify-content:center}
+.google-auth-note{margin-top:9px;color:#a93e3a;font-size:10px;line-height:1.5}

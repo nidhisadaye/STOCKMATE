@@ -1,0 +1,9 @@
+Django==6.1.4
+google-auth>=2.63,<3
+python-dotenv>=1.2,<2
+requests>=2.34,<3
+
+gunicorn
+dj-database-url
+psycopg2-binary
+whitenoise
